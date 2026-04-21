@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+  body {
+    background: linear-gradient(to bottom, #000000, #230827, #1b052d);
+    
+  }
+  .profile{
+    background: linear-gradient(to bottom, #000000, #230827, #1b052d);
+
+  }
